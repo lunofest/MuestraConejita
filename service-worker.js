@@ -1,9 +1,9 @@
-const CACHE_NAME = 'cache-v47'; // Use a static or manually managed version
+const CACHE_NAME = 'cache-v48'; // Use a static or manually managed version
 const RESOURCES_TO_PRECACHE = [
-    'estilos/normalize.css?v47',
-    'estilos/styles.css?v47',
-    'estilos/mediaQueries.css?v47',
-    'javascript/script.js?v47',
+    'estilos/normalize.css?v48',
+    'estilos/styles.css?v48',
+    'estilos/mediaQueries.css?v48',
+    'javascript/script.js?v48',
     // Add more resources here if needed
 ];
 
